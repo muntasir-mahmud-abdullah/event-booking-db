@@ -102,3 +102,48 @@ Attributes:
 [EventHive Booking System ERD](https://drawsql.app/teams/muntasir-mahmud/diagrams/eventhive-2)
 
 ---
+
+## queries.sql Explanation
+
+All four queries are written in the queries.sql file, in order, and each one is labelled with comment.
+
+---
+
+### Query 1: INNER JOIN
+Requirement: 
+Return the booking ID, attendee’s name, event ID, event title, ticket quantity, original booking total, and status for every booking. Include cancelled bookings and order by booking ID from lowest to highest.
+
+--- 
+
+### Query 2: NOT EXISTS
+Requirement: 
+Find events that have never received a booking. An event with only cancelled bookings still has booking history. Return the event ID, title, and category in ascending event ID order.
+
+---
+
+### Query 3: WHERE
+Requirement:
+Find events in the tech category that have at least one available seat and start on or after 1 February 2027 at 09:00 in Dhaka (2027-02-01 09:00:00+06). Use this fixed cutoff even if you run the query on another day. Return the event ID, title, available seats, and price. Sort by start time, then event ID, both ascending.
+
+---
+
+### Query 4: GROUP BY and HAVING
+Requirement:
+Report only events with more than two confirmed bookings. For each qualifying event, show its ID, title, number of confirmed bookings, total tickets sold, and revenue from confirmed bookings. Keep events with the same title separate. Show the highest revenue first. If two events have the same revenue, show the smaller event ID first.
+
+---
+
+## Key Features
+- Clean three-table design with proper keys and constraints
+- Use of INNER JOIN, NOT EXISTS, WHERE, GROUP BY, HAVING
+- Queries tested in PostgreSQL against sample dataset
+
+---
+
+## Viva Video
+[video link](http)
+
+---
+
+## Conclusion
+EventHive shows how a simple booking system can be modelled with three related tables and queried with joins, existence checks, filters and grouped reports.
