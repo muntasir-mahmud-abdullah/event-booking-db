@@ -141,7 +141,7 @@ Report only events with more than two confirmed bookings. For each qualifying ev
 ---
 
 ## Viva Video
-[video link](http)
+[video link](https://drive.google.com/drive/folders/1QPqUPHF7JKXvvlUj2cP7yNKg2dMePmgO?usp=sharing)
 
 ---
 
